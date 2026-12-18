@@ -14,6 +14,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/4hJ6bzm013/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/arynmishra2007)
 [![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=flat-square&logo=codeforces&logoColor=white)](https://atcoder.jp/users/Aryanmishra2007)
+[![X](https://img.shields.io/badge/X-@arynmishra2007-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/arynmishra2007)
 
 </div>
 
