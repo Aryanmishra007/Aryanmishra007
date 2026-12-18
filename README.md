@@ -39,7 +39,7 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>⚙️ <a href="https://github.com/Aryanmishra007/cpu-scheduling-visualizer">CPU Scheduling Visualizer</a></h4>
+      <h4>⚙️ <a href="https://github.com/Aryanmishra007/cpu-scheduling-visualizer">CPU Scheduling Visualizer</a> · <a href="https://aryanmishra-cpu-scheduling-visualizer.streamlit.app/">Live Demo ↗</a></h4>
       <p><strong>Problem:</strong> OS scheduling algorithms (FCFS, SJF, Round Robin, Priority) are hard to compare and reason about on paper.</p>
       <p><strong>Solution:</strong> Interactive Streamlit simulator and performance analyzer to visualize Gantt charts, turnaround time, and waiting time in real time.</p>
       <p><code>Python</code> <code>Streamlit</code></p>
