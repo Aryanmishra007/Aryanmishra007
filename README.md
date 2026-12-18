@@ -51,11 +51,12 @@
 
 ---
 
-### 💼 Experience, Education & Certification
+### 💼 Experience, Education & Focus
 
-- **Software Development Intern** — *Bitstack Developers, Noida* (`June 2026 – July 2026`)
-- **Microsoft Certified:** *Azure AI Fundamentals (AI-900)*
-- **B.Tech in Computer Science & Engineering** — *K.R. Mangalam University, Gurugram* (`2024 – 2028`)
+- 🏢 **Software Development Intern** — *Bitstack Developers, Noida* (`June 2026 – July 2026`)
+- ☁️ **Microsoft Certified:** *Azure AI Fundamentals (AI-900)*
+- 🎓 **B.Tech in Computer Science & Engineering** — *K.R. Mangalam University, Gurugram* (`2024 – 2028`)
+- 🔭 **Currently Focusing On:** *RAG & Vector Search (`FastAPI`, `LangChain`), Dockerized ML APIs, and DSA (`LeetCode`)*
 
 ---
 
