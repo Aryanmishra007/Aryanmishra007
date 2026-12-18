@@ -5,6 +5,7 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-aryanmishra007.github.io-6366f1?style=for-the-badge&logo=githubpages&logoColor=white)](https://aryanmishra007.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aryan_Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-mishra-731798266/)
 [![Email](https://img.shields.io/badge/Email-arynmishra2007%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arynmishra2007@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=Aryanmishra007&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 
