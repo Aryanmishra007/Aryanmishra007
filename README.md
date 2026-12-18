@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=180&section=header&text=Aryan%20Mishra&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineering%20%26%20Full-Stack%20Builder&descAlignY=68&descSize=16" width="100%" alt="Aryan Mishra Banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=B.Tech+CSE+'28+%C2%B7+Azure+AI-900+Certified;Building+Real-World+AI+%26+Web+Products;85%25%2B+CV+Accuracy+%C2%B7+268+Static+Pages+Shipped" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Aryan+Mishra+%F0%9F%91%8B;B.Tech+CSE+'28+%C2%B7+Azure+AI-900+Certified;Building+Real-World+AI+%26+Web+Products" alt="Typing SVG" />
 
 <br />
 
@@ -81,21 +79,15 @@
 
 ---
 
-### 🏆 Trophies & GitHub Analytics
+### 📊 GitHub & LeetCode Analytics
 
 <div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=Aryanmishra007&theme=tokyonight&no-frame=true&row=1&column=6)
-
-<br />
 
 ![Aryan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryanmishra007&show_icons=true&theme=tokyonight&hide_border=true)
 ![GitHub Streak](https://streak-stats.demolab.com?user=Aryanmishra007&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryanmishra007&layout=compact&theme=tokyonight&hide_border=true)
 ![LeetCode Stats](https://leetcard.jacoblin.cool/4hJ6bzm013?theme=tokyonight&font=Space%20Grotesk&ext=contest)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aryanmishra007&theme=tokyo-night&hide_border=true&area=true)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=90&section=footer" width="100%" alt="Footer Wave" />
 
