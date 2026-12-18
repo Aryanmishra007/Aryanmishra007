@@ -9,6 +9,12 @@
 [![Email](https://img.shields.io/badge/Email-arynmishra2007%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arynmishra2007@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=Aryanmishra007&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 
+<br />
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/4hJ6bzm013/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/arynmishra2007)
+[![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=flat-square&logo=codeforces&logoColor=white)](https://atcoder.jp/users/Aryanmishra2007)
+
 </div>
 
 ---
