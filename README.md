@@ -1,11 +1,12 @@
 <div align="center">
 
-# Hi, I'm Aryan Mishra 👋
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Aryan+Mishra+%F0%9F%91%8B;Full-Stack+Developer+%26+Product+Builder;Solving+Real-World+Problems+with+Code" alt="Typing SVG" />
 
-**Software Engineer & Product Builder** — *I build fast, practical software that solves real-world problems.*
+<br />
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-aryanmishra007.github.io-6366f1?style=for-the-badge&logo=githubpages&logoColor=white)](https://aryanmishra007.github.io/)
 [![Email](https://img.shields.io/badge/Email-arynmishra2007%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arynmishra2007@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=Aryanmishra007&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
@@ -13,41 +14,57 @@
 
 ### 🎯 Real-World Problems I've Solved
 
-#### 1. [CV Monsoon](https://github.com/Aryanmishra007/cv-monsoon) — *Fixing ATS Resume Rejections* ([Live App](https://cv-monsoon.netlify.app/))
-- **Problem:** Qualified candidates get auto-rejected because complex resume layouts break Applicant Tracking System (ATS) parsers.
-- **Solution:** Built a structured, distraction-free resume studio with ATS-safe hierarchy, live preview, and clean PDF/DOCX export.
-- **Stack:** `Node.js` · `JavaScript` · `CSS` · `LibSQL`
-
-#### 2. [NexusVerse Cinema](https://github.com/Aryanmishra007/nexusverse-cinema) — *Solving Multi-Order Watch Planning* ([Live App](https://nexusverse-cinema.netlify.app/))
-- **Problem:** Navigating 265+ interconnected titles across differing release vs. chronological orders without losing progress or needing a login.
-- **Solution:** Engineered a static Next.js + TypeScript architecture from a single typed catalog with Zod-validated `localStorage` sync and a daily-minute watch planner.
-- **Stack:** `Next.js` · `React` · `TypeScript` · `Playwright`
-
-#### 3. [CPU Scheduling Visualizer](https://github.com/Aryanmishra007/cpu-scheduling-visualizer) — *Making OS Scheduling Intuitive*
-- **Problem:** Operating Systems scheduling algorithms (FCFS, SJF, Round Robin, Priority) are hard to compare and reason about on paper.
-- **Solution:** Built an interactive Streamlit simulator and performance analyzer to visualize Gantt charts, turnaround time, and waiting time in real time.
-- **Stack:** `Python` · `Streamlit`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📄 <a href="https://github.com/Aryanmishra007/cv-monsoon">CV Monsoon</a> · <a href="https://cv-monsoon.netlify.app/">Live Demo ↗</a></h4>
+      <p><strong>Problem:</strong> Qualified candidates get auto-rejected because complex resume layouts break ATS parsers.</p>
+      <p><strong>Solution:</strong> Built a structured resume studio with ATS-safe hierarchy, live preview, and clean PDF/DOCX export.</p>
+      <p><code>Node.js</code> <code>JavaScript</code> <code>CSS</code> <code>LibSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎬 <a href="https://github.com/Aryanmishra007/nexusverse-cinema">NexusVerse Cinema</a> · <a href="https://nexusverse-cinema.netlify.app/">Live Demo ↗</a></h4>
+      <p><strong>Problem:</strong> Navigating 265+ interconnected titles across differing release vs. chronological orders without losing progress.</p>
+      <p><strong>Solution:</strong> Static Next.js + TypeScript app from a single typed catalog with Zod-validated <code>localStorage</code> sync and a daily-minute planner.</p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Playwright</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>⚙️ <a href="https://github.com/Aryanmishra007/cpu-scheduling-visualizer">CPU Scheduling Visualizer</a></h4>
+      <p><strong>Problem:</strong> OS scheduling algorithms (FCFS, SJF, Round Robin, Priority) are hard to compare and reason about on paper.</p>
+      <p><strong>Solution:</strong> Interactive Streamlit simulator and performance analyzer to visualize Gantt charts, turnaround time, and waiting time in real time.</p>
+      <p><code>Python</code> <code>Streamlit</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🛠️ Core Tech Stack
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Analytics
 
 <div align="center">
 
 ![Aryan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryanmishra007&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Aryanmishra007&theme=tokyonight&hide_border=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryanmishra007&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
