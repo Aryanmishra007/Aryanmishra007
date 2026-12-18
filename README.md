@@ -51,6 +51,14 @@
 
 ---
 
+### 💼 Experience, Education & Certification
+
+- **Software Development Intern** — *Bitstack Developers, Noida* (`June 2026 – July 2026`)
+- **Microsoft Certified:** *Azure AI Fundamentals (AI-900)*
+- **B.Tech in Computer Science & Engineering** — *K.R. Mangalam University, Gurugram* (`2024 – 2028`)
+
+---
+
 ### 🛠️ Core Tech Stack
 
 <div align="center">
@@ -84,6 +92,7 @@
 ![GitHub Streak](https://streak-stats.demolab.com?user=Aryanmishra007&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryanmishra007&layout=compact&theme=tokyonight&hide_border=true)
+![LeetCode Stats](https://leetcard.jacoblin.cool/4hJ6bzm013?theme=tokyonight&font=Space%20Grotesk&ext=contest)
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aryanmishra007&theme=tokyo-night&hide_border=true&area=true)
 
