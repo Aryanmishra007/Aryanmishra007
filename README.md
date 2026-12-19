@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="assets/aryan-mishra.jpg" width="120" alt="Aryan Mishra" />
+
+<br />
+
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Aryan+Mishra+%F0%9F%91%8B;B.Tech+CSE+'28+%C2%B7+Azure+AI-900+Certified;Building+Real-World+AI+%26+Web+Products" alt="Typing SVG" />
 
 <br />
